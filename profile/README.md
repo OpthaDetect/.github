@@ -26,7 +26,7 @@ OpthaDetect is a deep learning-powered tool that gives faster results in screeni
 
 ## How we work
 
-We treat patient data with the highest level of care. No patient data or identifiable medical images are ever stored in our repositories.
+We take data protection seriously. Our code repositories never contain patient data or medical images. With user consent, data may be used to improve our software, and anything a user deletes is removed from our systems. Access is restricted to authorised team members.
 
 ## Get in touch or request access
 
