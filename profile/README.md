@@ -2,7 +2,7 @@
 
 **Diabetic retinopathy is a leading cause of preventable sight loss. Caught early, it can be treated. We're building the technology to catch it sooner.**
 
-OpthaDetect is a deep learning-powered tool that gives faster results in screening for diabetic retinopathy. We focus on Africa, where access to eye specialists is limited and too many people are diagnosed too late.
+OpthaDetect is a deep learning-powered screening support tool **for healthcare professionals**. It helps clinicians identify signs of diabetic retinopathy faster, with a focus on Africa, where access to eye specialists is limited.
 
 🌐 [opthadetect.com](https://opthadetect.com) · 💼 [LinkedIn](https://www.linkedin.com/company/opthadetect/) · 🐦 [X](https://x.com/OpthaDetect)
 
@@ -12,7 +12,8 @@ OpthaDetect is a deep learning-powered tool that gives faster results in screeni
 
 - **Faster screening:** AI that helps flag signs of diabetic retinopathy from retinal images.
 - **Earlier diagnosis:** the sooner it's found, the more sight can be saved.
-- **Wider access:** research into how modern AI, including large language models, can bring quality eye care to people who currently have little or none.
+- **Wider access:** research into how modern AI can help health workers deliver quality eye screening where specialists are scarce.
+ >**Note:** OpthaDetect is designed for use by trained health workers only. It is not a diagnostic tool and is not intended for self-assessment. If you have concerns about your eyesight or diabetes, please speak to a doctor or eye care professional.
 
 ## Whoever you are, there's a place for you here
 
@@ -34,4 +35,4 @@ Our public repositories are open for anyone to follow and read. Our internal pro
 
 ---
 
-*OpthaDetect is a screening support and research project. It does not replace professional medical advice, diagnosis or treatment.*
+*OpthaDetect is a clinical screening support and research tool for use by healthcare professionals. It does not replace clinical judgement, diagnosis or treatment.*
